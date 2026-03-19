@@ -1,0 +1,16 @@
+/* public/test.css */
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: navy;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    color: darkgray;
+    text-align: center;
+}

@@ -1,0 +1,796 @@
+.theade_tr_style {
+    background-color: #007d9e;
+    color: white;
+    font-style: normal;
+}
+
+.required_asterisk {
+    color: red;
+}
+
+.pharmacy_purchase_sale_input {
+    width: 50px;
+}
+
+.plus_icon {
+    color: #b8f272;
+}
+
+.select_class {
+    display: block;
+    width: 100%;
+    height: 26px;
+    padding: 0px 8px;
+    font-size: 15px;
+    font-family: 'Ruda', sans-serif;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #f8f8f8;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+    -webkit-transition: border-color ease-in-out 0.15s, -webkit-box-shadow ease-in-out 0.15s;
+    -o-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+
+.class_for_desable {
+    /* background-color: rgba(236, 240, 241, 0.5); */
+    background-color: gray;
+    pointer-events: none;
+}
+.td_align_right
+{
+    float:right;
+}
+
+body{
+    /* overflow: hidden; */
+}
+/* css for sweet alert */
+.custome_alert
+{
+    background: #fcf8e3;
+    padding: 20px 40px;
+    min-width: 420px;
+    position: absolute;
+    right: 0px;
+    top: 10px;
+    border-radius: 4px;
+    border-left: 8px solid #faebcc;
+    overflow: hidden;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+}
+.custome_alert.showAlert
+{
+    opacity: 1;
+    pointer-events: auto;
+}
+.custome_alert.show
+{
+    animation: show_slide 1s ease forwards;
+}
+@keyframes show_slide {
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-10%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10px);
+    }
+}
+.custome_alert.hide
+{
+    animation: hide_slide 1s ease forwards;
+}
+@keyframes hide_slide {
+    0%{
+        transform: translateX(-10px);
+    }
+    40%{
+        transform: translateX(0%);
+    }
+    80%{
+        transform: translateX(-10%);
+    }
+    100%{
+        transform: translateX(100px);
+    }
+}
+.custome_alert .fa-exclamation-circle
+{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a6d3b;
+    font-size: 30px;
+}
+.custome_alert .msg
+{
+    padding: 0 20px;
+    font-size: 18px;
+    color: #8a6d3b;
+}
+.custome_alert .close-btn
+{
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    padding: 20px 18px;
+    background: #faebcc;
+    transform: translateY(-50%);
+}
+.close-btn:hover
+{
+    background: #8a6d3b;
+}
+.close-btn .times-circle
+{
+    color: #ce8500;
+    font-size: 12px;
+    line-height: 40px;
+}
+/* close here css for sweet alert */
+/* css for custome_success alert */
+.custome_success
+{
+    background: #dff0d8;
+    padding: 20px 40px;
+    min-width: 420px;
+    position: absolute;
+    right: 0px;
+    top: 10px;
+    border-radius: 4px;
+    border-left: 8px solid #dff0d8;
+    overflow: hidden;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+}
+.custome_success.showAlert
+{
+    opacity: 1;
+    pointer-events: auto;
+}
+.custome_success.show
+{
+    animation: show_slide 1s ease forwards;
+}
+@keyframes show_slide {
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-10%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10px);
+    }
+}
+.custome_success.hide
+{
+    animation: hide_slide 1s ease forwards;
+}
+@keyframes hide_slide {
+    0%{
+        transform: translateX(-10px);
+    }
+    40%{
+        transform: translateX(0%);
+    }
+    80%{
+        transform: translateX(-10%);
+    }
+    100%{
+        transform: translateX(100px);
+    }
+}
+.custome_success .fa-exclamation-circle
+{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #3c763d;
+    font-size: 30px;
+}
+.custome_success .msg
+{
+    padding: 0 20px;
+    font-size: 18px;
+    color: #3c763d;
+}
+.custome_success .close-btn
+{
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    padding: 20px 18px;
+    background: #b8f272;
+    transform: translateY(-50%);
+}
+.custome_success .close-btn:hover
+{
+    background: #3c763d;
+}
+.close-btn .times-circle
+{
+    color: #ce8500;
+    font-size: 12px;
+    line-height: 40px;
+}
+/* close here css for custome_success alert */
+/* css for custome_danger alert */
+.custome_danger
+{
+    background: #f2dede;
+    padding: 20px 40px;
+    min-width: 420px;
+    position: absolute;
+    right: 0px;
+    top: 10px;
+    border-radius: 4px;
+    border-left: 8px solid #ebccd1;
+    overflow: hidden;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+}
+.custome_danger.showAlert
+{
+    opacity: 1;
+    pointer-events: auto;
+}
+.custome_danger.show
+{
+    animation: show_slide 1s ease forwards;
+}
+@keyframes show_slide {
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-10%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10px);
+    }
+}
+.custome_danger.hide
+{
+    animation: hide_slide 1s ease forwards;
+}
+@keyframes hide_slide {
+    0%{
+        transform: translateX(-10px);
+    }
+    40%{
+        transform: translateX(0%);
+    }
+    80%{
+        transform: translateX(-10%);
+    }
+    100%{
+        transform: translateX(100px);
+    }
+}
+.custome_danger .fa-exclamation-circle
+{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a94442;
+    font-size: 30px;
+}
+.custome_danger .msg
+{
+    padding: 0 20px;
+    font-size: 18px;
+    color: #a94442;
+}
+.custome_danger .close-btn
+{
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    padding: 20px 18px;
+    background: #ebccd1;
+    transform: translateY(-50%);
+}
+.custome_danger .close-btn:hover
+{
+    background: #a94442;
+}
+.close-btn .times-circle
+{
+    color: #ce8500;
+    font-size: 12px;
+    line-height: 40px;
+}
+/* close here css for custome_danger alert */
+.patient_list
+{
+    margin-left: -31px;
+}
+.border-gray-300
+{
+    background-color: #007bff !important;
+}
+thead
+{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+/* ######################################################## */
+
+.multi-select-dropdown {
+            position: relative;
+            width: 100%;
+        }
+
+.multi-select-input {
+    width: 100%;
+    padding: 10px 40px 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+    cursor: pointer;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.multi-select-input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.multi-select-arrow {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    transition: transform 0.2s;
+}
+
+.multi-select-dropdown.open .multi-select-arrow {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.multi-select-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+}
+
+.multi-select-search {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.multi-select-search input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    outline: none;
+}
+
+.multi-select-option {
+    padding: 10px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.multi-select-option:hover {
+    background-color: #f8f9fa;
+}
+
+.multi-select-option.selected {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.multi-select-option input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.selected-tag {
+    background-color: #007bff;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    margin: 2px;
+}
+
+.selected-tag .remove-tag {
+    margin-left: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.selected-tag .remove-tag:hover {
+    opacity: 0.7;
+}
+
+.placeholder-text {
+    color: #999;
+    font-style: italic;
+}
+
+.select-all-option {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: bold;
+}
+
+.no-results {
+    padding: 10px 12px;
+    color: #999;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ############## start css for bed status model ############## */
+/* Bed Availability Dashboard Styles */
+.bed-modal-full .modal-dialog {
+    max-width: 95%;
+    margin: 1.75rem auto;
+}
+
+.bed-legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.bed-legend .legend {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    gap: 8px;
+}
+
+.bed-legend .legend::before {
+    content: '';
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.bed-legend .legend.available {
+    background: #28a745;
+}
+
+.bed-legend .legend.occupied {
+    background: #ff6b6b;
+}
+
+.bed-legend .legend.maintenance {
+    background: #ffc107;
+    color: #333;
+}
+
+.bed-legend .legend.reserved {
+    background: #17a2b8;
+}
+
+.bed-legend .legend.cleaning {
+    background: #e83e8c;
+}
+
+/* Department Section */
+.department-section {
+    margin-bottom: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.department-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.department-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.department-title i {
+    font-size: 24px;
+}
+
+.department-stats {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.stat-badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stat-badge.total {
+    background: rgba(255,255,255,0.25);
+    color: white;
+}
+
+.stat-badge.available-stat {
+    background: #28a745;
+    color: white;
+}
+
+.stat-badge.occupied-stat {
+    background: #ff6b6b;
+    color: white;
+}
+
+.stat-badge.others-stat {
+    background: #ffc107;
+    color: #333;
+}
+
+/* Bed Cards Grid */
+.beds-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 25px;
+    background: #f8f9fa;
+}
+
+.bed-card {
+    background: white;
+    border-radius: 12px;
+    padding: 5px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.bed-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: currentColor;
+}
+
+.bed-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.bed-card.available {
+    border-color: #28a745;
+    color: #28a745;
+}
+
+.bed-card.available:hover {
+    background: #e8f5e9;
+}
+
+.bed-card.occupied {
+    border-color: #ff6b6b;
+    color: #ff6b6b;
+}
+
+.bed-card.occupied:hover {
+    background: #ffebee;
+}
+
+.bed-card.maintenance {
+    border-color: #ffc107;
+    color: #ffc107;
+}
+
+.bed-card.maintenance:hover {
+    background: #fff8e1;
+}
+
+.bed-card.reserved {
+    border-color: #17a2b8;
+    color: #17a2b8;
+}
+
+.bed-card.reserved:hover {
+    background: #e0f7fa;
+}
+
+.bed-card.cleaning {
+    border-color: #e83e8c;
+    color: #e83e8c;
+}
+
+.bed-card.cleaning:hover {
+    background: #fce4ec;
+}
+
+.bed-icon {
+    font-size: 20px;
+    margin-bottom: 6px;
+    opacity: 0.8;
+}
+
+.bed-number {
+    font-size: 16px;
+    font-weight: 700;
+    /* margin-bottom: 10px; */
+    color: #333;
+}
+
+
+.bed-status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: 600;
+    color: white;
+    /* margin-bottom: 8px; */
+    text-transform: uppercase;
+}
+
+.bed-status-badge.available {
+    background: #28a745;
+}
+
+.bed-status-badge.occupied {
+    background: #ff6b6b;
+}
+
+.bed-status-badge.maintenance {
+    background: #ffc107;
+    color: #333;
+}
+
+.bed-status-badge.reserved {
+    background: #17a2b8;
+}
+
+.bed-status-badge.cleaning {
+    background: #e83e8c;
+}
+
+.bed-patient-name {
+    font-size: 12px;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.bed-duration {
+    font-size: 11px;
+    color: #999;
+}
+
+.bed-ward-label {
+    font-size: 16px;
+    font-weight: 700;
+    color: black;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #eee;
+}
+
+/* Loading and Empty States */
+.loading-spinner {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.loading-spinner i {
+    font-size: 48px;
+    color: #667eea;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+}
+
+.empty-state i {
+    font-size: 64px;
+    margin-bottom: 20px;
+    opacity: 0.3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .beds-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .department-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .bed-modal-full .modal-dialog {
+        max-width: 100%;
+        margin: 0;
+    }
+}
+/* ############## close css for bed status model ############## */

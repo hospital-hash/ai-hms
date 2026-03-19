@@ -1,0 +1,1 @@
+<a href="javascript:void(0)" class="btn btn-info m-r-20 print_btn" onClick="excel_export_function('<?php echo $page_data['page_title'].date(' d/m/Y : h:i:A');?>')">Excel</a>

@@ -1,0 +1,11 @@
+<label class="col-lg-2 col-md-2 control-label" for="vendor_id">Vendor</label>
+<div class="col-lg-2 col-md-2">
+    <select class="form-control" name="vendor_id">
+        <option value="">All</option>
+        <?php 
+            $results = DB::table('store_vendor_masters')->where('status',1)->get();
+            foreach($results as $result){?>
+        <option value="{{@$result->code}}" <?php if(@$post_data['vendor_id']==@$result->code){echo 'selected';}?> >{{$result->name}}</option>
+        <?php }?>
+    </select>
+</div>

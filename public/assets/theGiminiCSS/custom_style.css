@@ -1,0 +1,329 @@
+.theade_tr_style {
+    background-color: #007d9e;
+    color: white;
+    font-style: normal;
+}
+
+.required_asterisk {
+    color: red;
+}
+
+.pharmacy_purchase_sale_input {
+    width: 50px;
+}
+
+.plus_icon {
+    color: #b8f272;
+}
+
+.select_class {
+    display: block;
+    width: 100%;
+    height: 26px;
+    padding: 0px 8px;
+    font-size: 15px;
+    font-family: 'Ruda', sans-serif;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #f8f8f8;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+    -webkit-transition: border-color ease-in-out 0.15s, -webkit-box-shadow ease-in-out 0.15s;
+    -o-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+
+.class_for_desable {
+    /* background-color: rgba(236, 240, 241, 0.5); */
+    background-color: gray;
+    pointer-events: none;
+}
+.td_align_right
+{
+    float:right;
+}
+
+body{
+    /* overflow: hidden; */
+}
+/* css for sweet alert */
+.custome_alert
+{
+    background: #fcf8e3;
+    padding: 20px 40px;
+    min-width: 420px;
+    position: absolute;
+    right: 0px;
+    top: 10px;
+    border-radius: 4px;
+    border-left: 8px solid #faebcc;
+    overflow: hidden;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+}
+.custome_alert.showAlert
+{
+    opacity: 1;
+    pointer-events: auto;
+}
+.custome_alert.show
+{
+    animation: show_slide 1s ease forwards;
+}
+@keyframes show_slide {
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-10%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10px);
+    }
+}
+.custome_alert.hide
+{
+    animation: hide_slide 1s ease forwards;
+}
+@keyframes hide_slide {
+    0%{
+        transform: translateX(-10px);
+    }
+    40%{
+        transform: translateX(0%);
+    }
+    80%{
+        transform: translateX(-10%);
+    }
+    100%{
+        transform: translateX(100px);
+    }
+}
+.custome_alert .fa-exclamation-circle
+{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a6d3b;
+    font-size: 30px;
+}
+.custome_alert .msg
+{
+    padding: 0 20px;
+    font-size: 18px;
+    color: #8a6d3b;
+}
+.custome_alert .close-btn
+{
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    padding: 20px 18px;
+    background: #faebcc;
+    transform: translateY(-50%);
+}
+.close-btn:hover
+{
+    background: #8a6d3b;
+}
+.close-btn .times-circle
+{
+    color: #ce8500;
+    font-size: 12px;
+    line-height: 40px;
+}
+/* close here css for sweet alert */
+/* css for custome_success alert */
+.custome_success
+{
+    background: #dff0d8;
+    padding: 20px 40px;
+    min-width: 420px;
+    position: absolute;
+    right: 0px;
+    top: 10px;
+    border-radius: 4px;
+    border-left: 8px solid #dff0d8;
+    overflow: hidden;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+}
+.custome_success.showAlert
+{
+    opacity: 1;
+    pointer-events: auto;
+}
+.custome_success.show
+{
+    animation: show_slide 1s ease forwards;
+}
+@keyframes show_slide {
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-10%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10px);
+    }
+}
+.custome_success.hide
+{
+    animation: hide_slide 1s ease forwards;
+}
+@keyframes hide_slide {
+    0%{
+        transform: translateX(-10px);
+    }
+    40%{
+        transform: translateX(0%);
+    }
+    80%{
+        transform: translateX(-10%);
+    }
+    100%{
+        transform: translateX(100px);
+    }
+}
+.custome_success .fa-exclamation-circle
+{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #3c763d;
+    font-size: 30px;
+}
+.custome_success .msg
+{
+    padding: 0 20px;
+    font-size: 18px;
+    color: #3c763d;
+}
+.custome_success .close-btn
+{
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    padding: 20px 18px;
+    background: #b8f272;
+    transform: translateY(-50%);
+}
+.custome_success .close-btn:hover
+{
+    background: #3c763d;
+}
+.close-btn .times-circle
+{
+    color: #ce8500;
+    font-size: 12px;
+    line-height: 40px;
+}
+/* close here css for custome_success alert */
+/* css for custome_danger alert */
+.custome_danger
+{
+    background: #f2dede;
+    padding: 20px 40px;
+    min-width: 420px;
+    position: absolute;
+    right: 0px;
+    top: 10px;
+    border-radius: 4px;
+    border-left: 8px solid #ebccd1;
+    overflow: hidden;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+}
+.custome_danger.showAlert
+{
+    opacity: 1;
+    pointer-events: auto;
+}
+.custome_danger.show
+{
+    animation: show_slide 1s ease forwards;
+}
+@keyframes show_slide {
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-10%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10px);
+    }
+}
+.custome_danger.hide
+{
+    animation: hide_slide 1s ease forwards;
+}
+@keyframes hide_slide {
+    0%{
+        transform: translateX(-10px);
+    }
+    40%{
+        transform: translateX(0%);
+    }
+    80%{
+        transform: translateX(-10%);
+    }
+    100%{
+        transform: translateX(100px);
+    }
+}
+.custome_danger .fa-exclamation-circle
+{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a94442;
+    font-size: 30px;
+}
+.custome_danger .msg
+{
+    padding: 0 20px;
+    font-size: 18px;
+    color: #a94442;
+}
+.custome_danger .close-btn
+{
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    padding: 20px 18px;
+    background: #ebccd1;
+    transform: translateY(-50%);
+}
+.custome_danger .close-btn:hover
+{
+    background: #a94442;
+}
+.close-btn .times-circle
+{
+    color: #ce8500;
+    font-size: 12px;
+    line-height: 40px;
+}
+/* close here css for custome_danger alert */
